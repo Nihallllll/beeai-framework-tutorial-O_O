@@ -1,0 +1,21 @@
+{
+  "name": "bee-agent-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/groq": "^1.2.9",
+    "bee-agent-framework": "^0.1.2",
+    "beeai-framework": "^0.1.18",
+    "dotenv": "17.2.3",
+    "groq": "^4.10.2",
+    "groq-sdk": "^0.33.0"
+  }
+}
