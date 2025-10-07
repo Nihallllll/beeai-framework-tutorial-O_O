@@ -6,6 +6,7 @@ import { Message, Role } from 'bee-agent-framework/backend/message';
 import readline from 'readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
 
+
 // Guard for API key
 if (!process.env.GROQ_API_KEY) {
     console.error('Missing GROQ_API_KEY in .env. Please add GROQ_API_KEY=your_key');
